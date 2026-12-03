@@ -1,0 +1,8 @@
+# Exclude raw images (per assignment instructions) and downloaded model weights
+data/raw_images/
+*.pt
+*.pth
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+build_notebook.py
