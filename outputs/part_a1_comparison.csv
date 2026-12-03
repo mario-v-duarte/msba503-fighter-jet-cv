@@ -1,0 +1,13 @@
+image_id,category,yolo_time_s,yolo_count,yolo_airplanes,yolo_objects,yolo_mean_prob,yolo_max_prob,frcnn_time_s,frcnn_count,frcnn_airplanes,frcnn_objects,frcnn_mean_prob,frcnn_max_prob
+img_01,carrier_deck,0.026,1,1,airplane (1),0.857,0.857,0.439,3,3,airplane (3),0.843,0.994
+img_02,carrier_deck,0.021,1,1,airplane (1),0.873,0.873,0.332,7,2,"person (4), airplane (2), boat (1)",0.824,0.996
+img_03,carrier_deck,0.025,1,1,airplane (1),0.873,0.873,0.423,3,1,"person (2), airplane (1)",0.757,0.997
+img_04,carrier_deck,0.029,4,1,"person (3), airplane (1)",0.566,0.639,0.424,23,1,"person (19), airplane (1), motorcycle (1), backpack (1), bottle (1)",0.84,0.992
+img_05,flight_line,0.028,1,1,airplane (1),0.834,0.834,0.426,5,3,"airplane (3), person (2)",0.831,0.995
+img_06,in_flight,0.032,1,1,airplane (1),0.664,0.664,0.382,3,3,airplane (3),0.875,0.974
+img_07,in_flight,0.026,1,1,airplane (1),0.893,0.893,0.424,1,1,airplane (1),0.999,0.999
+img_08,in_flight,0.024,2,2,airplane (2),0.921,0.934,0.424,2,2,airplane (2),1.0,1.0
+img_09,in_flight,0.023,6,6,airplane (6),0.69,0.764,0.472,6,6,airplane (6),0.992,0.999
+img_10,flight_line,0.024,2,1,"airplane (1), truck (1)",0.568,0.576,0.424,3,1,"airplane (1), truck (1), car (1)",0.953,0.998
+img_11,flight_line,0.025,1,0,truck (1),0.763,0.763,0.421,2,0,"truck (1), person (1)",0.773,0.985
+img_12,flight_line,0.026,1,0,person (1),0.72,0.72,0.43,2,0,"person (1), cell phone (1)",0.753,0.838
